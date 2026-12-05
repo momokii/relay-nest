@@ -10,7 +10,7 @@
     "start": "node dist/index.cjs"
   },
   "dependencies": {
-    "@fastify/cors": "10.0.2",
+    "@fastify/cors": "11.4.3",
     "@waha-command-center/config": "workspace:*",
     "@waha-command-center/domain": "workspace:*",
     "@waha-command-center/waha-contracts": "workspace:*",
