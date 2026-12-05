@@ -16,7 +16,7 @@
     "@waha-command-center/waha-contracts": "workspace:*",
     "drizzle-orm": "0.45.2",
     "fastify": "5.8.5",
-    "postgres": "3.4.7",
+    "postgres": "4.2.0",
     "zod": "3.25.76"
   },
   "devDependencies": {
