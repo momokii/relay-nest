@@ -14,7 +14,7 @@
     "@waha-command-center/config": "workspace:*",
     "@waha-command-center/domain": "workspace:*",
     "@waha-command-center/waha-contracts": "workspace:*",
-    "drizzle-orm": "0.45.2",
+    "drizzle-orm": "0.45.4",
     "fastify": "5.8.5",
     "postgres": "3.4.7",
     "zod": "3.25.76"
